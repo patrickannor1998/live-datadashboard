@@ -1,0 +1,8 @@
+{
+  "name": "live-data-dashboard-root",
+  "private": true,
+  "scripts": {
+    "dev": "yarn --cwd \"live data dashboard\" dev --host",
+    "build": "yarn --cwd \"live data dashboard\" build"
+  }
+}
