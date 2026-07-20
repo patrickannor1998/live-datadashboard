@@ -3,6 +3,6 @@
   "private": true,
   "scripts": {
     "dev": "yarn --cwd \"live data dashboard\" dev --host",
-    "build": "yarn --cwd \"live data dashboard\" build"
+    "build": "yarn --cwd \"live data dashboard\" install && yarn --cwd \"live data dashboard\" build"
   }
 }
